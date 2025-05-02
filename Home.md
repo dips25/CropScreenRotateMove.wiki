@@ -26,16 +26,11 @@ repositories {
 `*         </activity>`
 
 
-### Add in activity/fragment/dialog
-
- `bp = findViewById<BottleProgress>(R.id.bottle_progress)`
-
-        `//set the colors(default blue)`
-        `bp!!.setColors(intArrayOf(android.R.color.holo_purple`
-            `,android.R.color.holo_red_dark`
-            `,android.R.color.holo_green_light))`
-
 ### Start the Activity
+
+`Intent intent = new Intent(this , CropActivity.class);`
+                            `intent.putExtra("data",uri.toString());`
+                            `startActivity(intent);`
 
 ![Screenshot_20250502_111127](https://github.com/user-attachments/assets/6a4253ff-db0a-4e59-8d68-f53ef52ce7bf)
 ![Screenshot_20250502_111143](https://github.com/user-attachments/assets/92036971-373b-4df0-b76b-a6324b28ff7e)
